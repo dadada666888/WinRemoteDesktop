@@ -1,0 +1,12 @@
+<Window x:Class="WinRemoteDesktop.Views.RdpWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="RDP" Height="768" Width="1024"
+        WindowState="Maximized"
+        Background="Black"
+        FontFamily="Microsoft YaHei UI"
+        KeyDown="Window_KeyDown">
+    <Grid>
+        <WindowsFormsHost x:Name="wfHost" />
+    </Grid>
+</Window>
